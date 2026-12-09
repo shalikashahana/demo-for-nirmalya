@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+<title>Nirmalya (Veg) @ Shiok Lah! (Non-veg) — Trichy</title>
+<meta name="description" content="Nirmalya (Veg) @ Shiok Lah! (Non-veg) — Asian restaurant at Karur Bypass Road, Tiruchirappalli. Opens 11:30 AM." />
+<style>
+/* 1. Tokens & Dark Mode */
+:root{
+  --bg:#fbf7f0;--bg-v:#eef7f1;--bg-nv:#fdf0ef;--sf:#fff;--sf-s:rgba(255,255,255,.82);
+  --tx:#1e1b18;--mu:#5f5850;--bd:rgba(30,27,24,.1);
+  --v:#1b6b46;--v-s:rgba(27,107,70,.12);--v-g:rgba(27,107,70,.24);
+  --nv:#b42b2b;--nv-s:rgba(180,43,43,.12);--nv-g:rgba(180,43,43,.24);
+  --au:#c68b2c;--sh:0 12px 30px rgba(28,22,16,.07);--sh2:0 20px 42px rgba(28,22,16,.14);
+  --r:20px;--serif:Georgia,'Palatino Linotype',Palatino,serif;
+  --sans:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+}
+@media(prefers-color-scheme:dark){:root{
+  --bg:#141210;--bg-v:#0f1914;--bg-nv:#1c1111;--sf:#1e1b18;--sf-s:rgba(30,27,24,.84);
+  --tx:#f5efe6;--mu:#b5aca2;--bd:rgba(245,239,230,.12);
+  --v:#48b87f;--v-s:rgba(72,184,127,.16);--v-g:rgba(72,184,127,.26);
+  --nv:#eb5e5e;--nv-s:rgba(235,94,94,.16);--nv-g:rgba(235,94,94,.26);
+  --sh:0 12px 30px rgba(0,0,0,.35);--sh2:0 22px 44px rgba(0,0,0,.5);
+}}
+/* 2. Base & Theme Transition */
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{margin:0;font-family:var(--sans);background:var(--bg);color:var(--tx);line-height:1.6;overflow-x:clip;transition:background-color .75s ease,color .35s ease;-webkit-font-smoothing:antialiased}
+body[data-theme="veg"]{background:var(--bg-v)}
+body[data-theme="nonveg"]{background:var(--bg-nv)}
+h1,h2,h3{font-family:var(--serif);font-weight:700;letter-spacing:-.015em;line-height:1.18;margin:0}
+p{margin:0}a{color:inherit;text-decoration:none}
+.c{width:min(1060px,92vw);margin-inline:auto}
+section{padding:4rem 0;position:relative}
+/* 3. Progress Bar, Demo Banner & Sticky Nav */
+.pw{position:fixed;top:0;left:0;right:0;height:3.5px;z-index:1000;pointer-events:none}
+.pb{height:100%;width:0;background:linear-gradient(90deg,var(--v),var(--au),var(--nv));transition:width .08s linear}
+.demo{background:linear-gradient(90deg,var(--v-s),var(--nv-s));border-bottom:1px solid var(--bd);text-align:center;font-size:.76rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:.4rem 1rem;color:var(--mu)}
+.nw{position:sticky;top:0;z-index:900;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:var(--sf-s);border-bottom:1px solid var(--bd)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.brand{font-family:var(--serif);font-size:.98rem;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.brand .v{color:var(--v)}.brand .nv{color:var(--nv)}
+.nl{display:flex;gap:.35rem;overflow-x:auto;scrollbar-width:none}.nl::-webkit-scrollbar{display:none}
+.nl a{font-size:.84rem;font-weight:600;padding:.38rem .7rem;border-radius:999px;white-space:nowrap;color:var(--mu);transition:background-color .25s,color .25s}
+.nl a:hover,.nl a:focus-visible{background:var(--bd);color:var(--tx);outline:none}
+/* 4. Hero & Parallax Floating Emojis */
+.hero{min-height:calc(90svh - 80px);display:grid;place-items:center;text-align:center;padding:3rem 0 4rem;overflow:hidden}
+.hg{position:absolute;inset:-20% -10% auto;height:120%;pointer-events:none;background:radial-gradient(circle at 22% 28%,var(--v-s),transparent 44%),radial-gradient(circle at 78% 68%,var(--nv-s),transparent 46%)}
+.fl{position:absolute;inset:0;pointer-events:none;z-index:1}
+.fe{position:absolute;font-size:clamp(1.8rem,4.5vw,3.1rem);opacity:.86;filter:drop-shadow(0 8px 14px rgba(0,0,0,.12));will-change:transform}
+.f1{top:10%;left:7%}.f2{top:16%;right:8%}.f3{bottom:24%;left:10%}.f4{bottom:20%;right:9%}
+.f5{top:48%;left:4%;font-size:clamp(1.4rem,3vw,2.1rem);opacity:.65}.f6{top:44%;right:4%;font-size:clamp(1.4rem,3vw,2.1rem);opacity:.65}
+.hi{position:relative;z-index:2;max-width:720px;padding-inline:.4rem}
+.ey{display:inline-flex;align-items:center;gap:.45rem;padding:.38rem .9rem;border-radius:999px;background:var(--sf);border:1px solid var(--bd);box-shadow:var(--sh);font-size:.8rem;font-weight:600;color:var(--mu);margin-bottom:1.1rem}
+.hero h1{font-size:clamp(2.1rem,6vw,4rem);margin-bottom:.9rem}.hero h1 .v{color:var(--v)}.hero h1 .nv{color:var(--nv)}
+.hs{font-size:clamp(.98rem,2.2vw,1.15rem);color:var(--mu);max-width:56ch;margin:0 auto 1.6rem}
+.cr{display:flex;flex-wrap:wrap;justify-content:center;gap:.7rem;margin-bottom:2rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;padding:.8rem 1.35rem;border-radius:999px;font-weight:700;font-size:.94rem;border:1px solid transparent;cursor:pointer;transition:transform .22s ease,box-shadow .22s ease}
+.btn:hover,.btn:active{transform:translateY(-2px)}
+.bv{background:var(--v);color:#fff;box-shadow:0 8px 22px var(--v-g)}.bnv{background:var(--nv);color:#fff;box-shadow:0 8px 22px var(--nv-g)}
+.bg{background:var(--sf);border-color:var(--bd);box-shadow:var(--sh)}
+.hint{display:inline-flex;flex-direction:column;align-items:center;gap:.2rem;font-size:.76rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mu);animation:b 2s infinite}
+@keyframes b{0%,20%,50%,80%,100%{transform:translateY(0)}40%{transform:translateY(7px)}60%{transform:translateY(3px)}}
+/* 5. Scroll Reveal & Card Lift/Glow */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.22,1,.36,1),transform .7s cubic-bezier(.22,1,.36,1);transition-delay:var(--d,0ms)}
+.rv.in{opacity:1;transform:translateY(0)}
+.card{background:var(--sf);border:1px solid var(--bd);border-radius:var(--r);padding:1.35rem;box-shadow:var(--sh);transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease}
+.card:hover,.card:active,.card:focus-within{transform:translateY(-6px) scale(1.01);box-shadow:var(--sh2)}
+.vc:hover,.vc:active{border-color:var(--v);box-shadow:0 18px 40px var(--v-g)}
+.nvc:hover,.nvc:active{border-color:var(--nv);box-shadow:0 18px 40px var(--nv-g)}
+/* 6. Headers, Counters & Pills */
+.sh{max-width:640px;margin-bottom:2rem}
+.tag{display:inline-block;font-size:.74rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:.28rem .75rem;border-radius:999px;margin-bottom:.7rem;background:var(--bd);color:var(--mu)}
+.tv{background:var(--v-s);color:var(--v)}.tnv{background:var(--nv-s);color:var(--nv)}
+.sh h2{font-size:clamp(1.7rem,4vw,2.5rem);margin-bottom:.55rem}.sh p{color:var(--mu)}
+.sg{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:1rem;margin-bottom:1.3rem}
+.sn{font-family:var(--serif);font-size:clamp(2.1rem,5vw,3rem);font-weight:700;line-height:1.1;margin-bottom:.3rem}
+.sl{font-weight:700;font-size:.96rem}.ss{font-size:.84rem;color:var(--mu);margin-top:.18rem}
+.pr{display:flex;flex-wrap:wrap;gap:.5rem}.pill{padding:.42rem .88rem;border-radius:999px;background:var(--sf);border:1px solid var(--bd);font-size:.85rem;font-weight:600}
+/* 7. Sticky Dish Spotlight */
+.st-sec{padding:2rem 0}.st-tr{position:relative;min-height:185vh}
+.st-box{position:sticky;top:5.2rem;padding:1.8rem;border-radius:calc(var(--r) + 4px);background:var(--sf);border:1px solid var(--bd);box-shadow:var(--sh2);display:grid;grid-template-columns:1fr;gap:1.2rem;align-items:center;min-height:280px}
+@media(min-width:720px){.st-box{grid-template-columns:auto 1fr;gap:2rem;padding:2.4rem}}
+.st-em{font-size:clamp(3.5rem,9vw,5.2rem);line-height:1;text-align:center;transition:transform .35s ease,opacity .25s ease}
+.dots{display:flex;gap:.45rem;margin-top:1rem}.dots span{width:24px;height:5px;border-radius:99px;background:var(--bd);transition:background-color .3s,width .3s}
+.dots span.active{width:42px;background:var(--au)}
+/* 8. Menu Grids & 3-Step Order */
+.mg{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.05rem}
+.dt{display:flex;align-items:center;justify-content:space-between;margin-bottom:.75rem}.di{font-size:1.95rem;line-height:1}
+.sb{font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;padding:.24rem .58rem;border-radius:999px}
+.card h3{font-size:1.15rem;margin-bottom:.38rem}.desc{font-size:.9rem;color:var(--mu)}
+.og{display:grid;grid-template-columns:repeat(auto-fit,minmax(225px,1fr));gap:1.05rem}
+.sc{opacity:0;transform:translateY(24px) scale(.97);transition:opacity .6s ease,transform .6s ease}
+.og.animate .sc{opacity:1;transform:translateY(0) scale(1)}
+.og.animate .sc:nth-child(1){transition-delay:0ms}.og.animate .sc:nth-child(2){transition-delay:240ms}.og.animate .sc:nth-child(3){transition-delay:480ms}
+.num{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:50%;font-weight:800;font-size:.95rem;background:linear-gradient(135deg,var(--v),var(--nv));color:#fff;margin-bottom:.8rem}
+/* 9. Find Us, Footer & Mobile Bar */
+.fc{display:grid;gap:1.4rem;align-items:center}@media(min-width:720px){.fc{grid-template-columns:1.3fr auto}}
+.il{display:grid;gap:.5rem;margin-top:.8rem;font-size:.95rem;color:var(--mu)}.il strong{color:var(--tx)}
+footer{border-top:1px solid var(--bd);padding:2rem 0 calc(5.8rem + env(safe-area-inset-bottom));text-align:center;font-size:.85rem;color:var(--mu)}
+@media(min-width:768px){footer{padding-bottom:2.4rem}}
+.mb{position:fixed;left:0;right:0;bottom:0;z-index:950;display:grid;grid-template-columns:1fr 1fr;gap:.65rem;padding:.65rem .9rem calc(.65rem + env(safe-area-inset-bottom));background:var(--sf-s);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--bd)}
+.mb a{display:flex;align-items:center;justify-content:center;gap:.45rem;padding:.8rem .75rem;border-radius:14px;font-weight:700;font-size:.94rem;color:#fff}
+.mc{background:var(--nv)}.mw{background:var(--v)}@media(min-width:768px){.mb{display:none}}
+/* 10. Reduced Motion */
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .rv,.sc{opacity:1;transform:none}.st-tr{min-height:auto}.st-box{position:static}
+}
+</style>
+</head>
+<body data-theme="neutral">
+<div class="pw" aria-hidden="true"><div class="pb" id="pb"></div></div>
+<div class="demo">Demo draft, sample content &mdash; Sample dishes only, no real prices or photos</div>
+<header class="nw">
+  <div class="c nav">
+    <a href="#top" class="brand"><span class="v">Nirmalya</span> @ <span class="nv">Shiok Lah!</span></a>
+    <nav class="nl" aria-label="Primary">
+      <a href="#welcome">Welcome</a><a href="#veg">Veg</a><a href="#nonveg">Non-Veg</a><a href="#order">Order</a><a href="#find-us">Find Us</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hg" aria-hidden="true"></div>
+    <div class="fl" aria-hidden="true">
+      <span class="fe f1" data-speed=".18">🍜</span><span class="fe f2" data-speed="-.22">🥟</span>
+      <span class="fe f3" data-speed=".26">🥢</span><span class="fe f4" data-speed="-.16">🍛</span>
+      <span class="fe f5" data-speed=".12">🥬</span><span class="fe f6" data-speed="-.25">🌶️</span>
+    </div>
+    <div class="c hi">
+      <div class="ey">📍 Karur Bypass Road, Tiruchirappalli &bull; Opens 11:30 AM</div>
+      <h1><span class="v">Nirmalya (Veg)</span><br />@ <span class="nv">Shiok Lah! (Non-veg)</span></h1>
+      <p class="hs">Two dedicated Asian kitchens under one Trichy roof &mdash; vibrant plant-forward wok classics and bold coastal non-veg flavours, fresh from 11:30 AM.</p>
+      <div class="cr">
+        <a href="#veg" class="btn bv">Explore Veg Sample</a>
+        <a href="#nonveg" class="btn bnv">Explore Non-Veg Sample</a>
+        <a href="#find-us" class="btn bg">Book / Visit Us</a>
+      </div>
+      <a href="#welcome" class="hint" aria-label="Scroll down"><span>Scroll down</span><span>&darr;</span></a>
+    </div>
+  </section>
+
+  <!-- Welcome & Animated Counters -->
+  <section id="welcome">
+    <div class="c">
+      <div class="sh rv">
+        <span class="tag">Welcome to Trichy&rsquo;s Dual Asian Kitchen</span>
+        <h2>One address. Two distinct culinary souls.</h2>
+        <p>Pure vegetarian Asian comfort from Nirmalya and fiery non-veg plates from Shiok Lah!, prepared in separate dedicated kitchens.</p>
+      </div>
+      <div class="sg">
+        <div class="card rv" style="--d:0ms"><div class="sn" data-count="4.4" data-decimals="1">0.0</div><div class="sl">Google Rating</div><div class="ss">Loved by Trichy diners</div></div>
+        <div class="card rv" style="--d:100ms"><div class="sn" data-count="2" data-decimals="0">0</div><div class="sl">Dedicated Kitchens</div><div class="ss">Nirmalya (Veg) &amp; Shiok Lah! (Non-Veg)</div></div>
+        <div class="card rv" style="--d:200ms"><div class="sn" data-count="3" data-decimals="0">0</div><div class="sl">Core Services</div><div class="ss">Dine-in, Takeaway &amp; Delivery (+ Table Booking)</div></div>
+      </div>
+      <div class="pr rv" style="--d:260ms">
+        <span class="pill">🍽️ Dine-In</span><span class="pill">🥡 Takeaway</span><span class="pill">🛵 Delivery</span><span class="pill">🪑 Table Booking</span><span class="pill">🕦 Opens 11:30 AM</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sticky/Pinned Dish Story -->
+  <section class="st-sec" aria-label="Kitchen Spotlight">
+    <div class="c">
+      <div class="st-tr" id="stTr">
+        <div class="st-box">
+          <div class="st-em" id="stEm">🥗</div>
+          <div>
+            <span class="tag" id="stTag">Nirmalya (Veg) &bull; Sample Spotlight</span>
+            <h2 id="stTit" style="font-size:clamp(1.5rem,3.6vw,2.2rem);margin-bottom:.5rem">Nirmalya (Veg) &mdash; Fresh Wok &amp; Herbs</h2>
+            <p id="stDes" style="color:var(--mu);max-width:52ch">Crisp garden vegetables, hand-folded dim sum, and fragrant basil-garlic sauces tossed to order in a dedicated vegetarian kitchen.</p>
+            <div class="dots" id="stDots" aria-hidden="true"><span class="active"></span><span></span><span></span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Veg Menu (Sample) -->
+  <section id="veg" data-theme-section="veg">
+    <div class="c">
+      <div class="sh rv">
+        <span class="tag tv">Nirmalya &bull; 100% Vegetarian Kitchen</span>
+        <h2>Vibrant Veg Asian Plates</h2>
+        <p>Sample menu preview &mdash; crisp greens, aromatic broths, and wok-charred tofu.</p>
+      </div>
+      <div class="mg">
+        <article class="card vc rv" style="--d:0ms"><div class="dt"><span class="di">🥟</span><span class="sb tv">Sample Dish</span></div><h3>Steamed Emerald Dim Sum</h3><p class="desc">Translucent parcels with water chestnut, shiitake, and sesame oil.</p></article>
+        <article class="card vc rv" style="--d:90ms"><div class="dt"><span class="di">🍜</span><span class="sb tv">Sample Dish</span></div><h3>Crispy Tofu Hakka Noodles</h3><p class="desc">Wok-tossed noodles with seared tofu, peppers, and soy-ginger glaze.</p></article>
+        <article class="card vc rv" style="--d:180ms"><div class="dt"><span class="di">🍲</span><span class="sb tv">Sample Dish</span></div><h3>Thai Green Herb Curry</h3><p class="desc">Creamy coconut broth with sweet basil, baby corn, and jasmine rice.</p></article>
+        <article class="card vc rv" style="--d:270ms"><div class="dt"><span class="di">🥦</span><span class="sb tv">Sample Dish</span></div><h3>Burnt Garlic Wok Greens</h3><p class="desc">Charred broccoli, snow peas, and pok choy with crisp garlic.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Non-Veg Menu (Sample) -->
+  <section id="nonveg" data-theme-section="nonveg">
+    <div class="c">
+      <div class="sh rv">
+        <span class="tag tnv">Shiok Lah! &bull; Non-Veg Asian Kitchen</span>
+        <h2>Bold &amp; Fiery Non-Veg Classics</h2>
+        <p>Sample menu preview &mdash; inspired by Singaporean, Malaysian, and Pan-Asian street flavours.</p>
+      </div>
+      <div class="mg">
+        <article class="card nvc rv" style="--d:0ms"><div class="dt"><span class="di">🍗</span><span class="sb tnv">Sample Dish</span></div><h3>Wok-Tossed Chilli Chicken</h3><p class="desc">Glazed chicken bites with roasted chillies, scallions, and smoky soy.</p></article>
+        <article class="card nvc rv" style="--d:90ms"><div class="dt"><span class="di">🍤</span><span class="sb tnv">Sample Dish</span></div><h3>Singapore Sambal Prawns</h3><p class="desc">Juicy prawns seared in house sambal with curry leaves and lime.</p></article>
+        <article class="card nvc rv" style="--d:180ms"><div class="dt"><span class="di">🍛</span><span class="sb tnv">Sample Dish</span></div><h3>Shiok Lah! Laksa Bowl</h3><p class="desc">Spiced coconut noodle soup with poached chicken, egg, and herbs.</p></article>
+        <article class="card nvc rv" style="--d:270ms"><div class="dt"><span class="di">🔥</span><span class="sb tnv">Sample Dish</span></div><h3>Smoky Schezwan Fried Rice</h3><p class="desc">High-flame wok rice with roasted chicken and house chilli oil.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- How to Order in 3 Steps -->
+  <section id="order">
+    <div class="c">
+      <div class="sh rv">
+        <span class="tag">Fast &amp; Personal</span>
+        <h2>How to order in 3 steps</h2>
+        <p>Dine-in, takeaway, delivery, or table booking &mdash; reach us directly in seconds.</p>
+      </div>
+      <div class="og" id="og">
+        <div class="card sc"><div class="num">1</div><h3>Pick Your Kitchen</h3><p class="desc">Choose from Nirmalya (Veg), Shiok Lah! (Non-Veg), or mix both for your table.</p></div>
+        <div class="card sc"><div class="num">2</div><h3>Call or WhatsApp</h3><p class="desc">Message us at <strong>[PUT NUMBER HERE]</strong> for takeaway, delivery, or table booking.</p></div>
+        <div class="card sc"><div class="num">3</div><h3>Enjoy Fresh at 11:30 AM+</h3><p class="desc">Visit us at Karur Bypass Road or receive piping-hot Asian comfort at your door.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Find Us -->
+  <section id="find-us">
+    <div class="c">
+      <div class="card fc rv">
+        <div>
+          <span class="tag">Visit or Reserve</span>
+          <h2 style="font-size:clamp(1.6rem,3.8vw,2.3rem)">Find us in Tiruchirappalli</h2>
+          <div class="il">
+            <div><strong>Address:</strong> No 1, Taj Mahal Salai, Karur Bypass Road, Tiruchirappalli, Tamil Nadu</div>
+            <div><strong>Hours:</strong> Opens daily at 11:30 AM</div>
+            <div><strong>Services:</strong> Dine-in &bull; Takeaway &bull; Delivery &bull; Table Booking</div>
+            <div><strong>Phone / WhatsApp:</strong> [PUT NUMBER HERE]</div>
+          </div>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:.7rem">
+          <a class="btn bv" href="https://www.google.com/maps/search/?api=1&query=No+1+Taj+Mahal+Salai+Karur+Bypass+Road+Tiruchirappalli" target="_blank" rel="noopener noreferrer">📍 Open in Google Maps</a>
+          <a class="btn bnv" href="tel:[PUT NUMBER HERE]">📞 Call [PUT NUMBER HERE]</a>
+          <a class="btn bg" href="https://wa.me/[PUT NUMBER HERE]" target="_blank" rel="noopener noreferrer">💬 WhatsApp Order / Booking</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="c">
+    <p><strong>Nirmalya (Veg) @ Shiok Lah! (Non-veg)</strong> &bull; No 1, Taj Mahal Salai, Karur Bypass Road, Tiruchirappalli</p>
+    <p style="margin-top:.3rem">Demo draft, sample content &bull; No real prices, reviews, or photos are shown.</p>
+  </div>
+</footer>
+
+<div class="mb" role="region" aria-label="Quick Contact">
+  <a href="tel:[PUT NUMBER HERE]" class="mc">📞 Call Now</a>
+  <a href="https://wa.me/[PUT NUMBER HERE]" class="mw" target="_blank" rel="noopener noreferrer">💬 WhatsApp</a>
+</div>
+
+<script>
+/* Inline scroll & interaction engine */
+(()=>{
+  const rm=matchMedia('(prefers-reduced-motion:reduce)').matches,pb=document.getElementById('pb'),
+        fe=document.querySelectorAll('.fe'),tr=document.getElementById('stTr'),
+        em=document.getElementById('stEm'),tg=document.getElementById('stTag'),
+        ti=document.getElementById('stTit'),de=document.getElementById('stDes'),
+        ds=document.querySelectorAll('#stDots span');
+  const sl=[
+    {e:'🥗',t:'Nirmalya (Veg) • Sample Spotlight',h:'Nirmalya (Veg) — Fresh Wok & Herbs',d:'Crisp garden vegetables, hand-folded dim sum, and fragrant basil-garlic sauces tossed to order in a dedicated vegetarian kitchen.'},
+    {e:'🍜',t:'Shiok Lah! (Non-Veg) • Sample Spotlight',h:'Shiok Lah! — Bold Coastal Spice',d:'Simmered laksa broths, wok-charred sambal prawns, and smoky street noodles crafted in a separate non-veg kitchen.'},
+    {e:'🥢',t:'Together at One Table • Trichy',h:'Two Kitchens, One Happy Table',d:'Dine-in, takeaway, delivery, and table booking from 11:30 AM at Karur Bypass Road, Tiruchirappalli.'}
+  ];
+  let cur=0,tk=false;
+  const onS=()=>{
+    const y=scrollY,mx=document.documentElement.scrollHeight-innerHeight;
+    pb.style.width=(mx>0?Math.min(100,Math.max(0,(y/mx)*100)):0)+'%';
+    if(rm)return;
+    if(y<innerHeight*1.2)fe.forEach(el=>el.style.transform=`translate3d(0,${y*parseFloat(el.dataset.speed||'.15')}px,0)`);
+    if(tr){
+      const r=tr.getBoundingClientRect(),tot=tr.offsetHeight-innerHeight;
+      if(tot>0){
+        const i=Math.min(2,Math.floor(Math.min(1,Math.max(0,-r.top/tot))*2.99));
+        if(i!==cur){
+          cur=i;const s=sl[i];em.style.opacity='0';em.style.transform='scale(.86)';
+          setTimeout(()=>{em.textContent=s.e;tg.textContent=s.t;ti.textContent=s.h;de.textContent=s.d;em.style.opacity='1';em.style.transform='scale(1)'},130);
+          ds.forEach((d,k)=>d.classList.toggle('active',k===i));
+        }
+      }
+    }
+  };
+  addEventListener('scroll',()=>{if(!tk){requestAnimationFrame(()=>{onS();tk=false});tk=true}},{passive:true});
+  onS();
+
+  const rv=document.querySelectorAll('.rv');
+  if(!rm&&'IntersectionObserver'in window){
+    const io=new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');o.unobserve(e.target)}}),{threshold:.14});
+    rv.forEach(el=>io.observe(el));
+  }else rv.forEach(el=>el.classList.add('in'));
+
+  const og=document.getElementById('og');
+  if(og&&!rm&&'IntersectionObserver'in window)new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){og.classList.add('animate');o.disconnect()}},{threshold:.25}).observe(og);
+  else if(og)og.classList.add('animate');
+
+  const cnts=document.querySelectorAll('[data-count]');
+  const rc=el=>{
+    const t=parseFloat(el.dataset.count),d=parseInt(el.dataset.decimals||'0',10);
+    if(rm){el.textContent=t.toFixed(d);return}
+    const s=performance.now(),dur=1100;
+    const f=n=>{const p=Math.min(1,(n-s)/dur);el.textContent=(t*(1-Math.pow(1-p,3))).toFixed(d);if(p<1)requestAnimationFrame(f)};
+    requestAnimationFrame(f);
+  };
+  if('IntersectionObserver'in window){
+    const co=new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){rc(e.target);o.unobserve(e.target)}}),{threshold:.5});
+    cnts.forEach(el=>co.observe(el));
+  }else cnts.forEach(rc);
+
+  const ts=document.querySelectorAll('[data-theme-section]');
+  if('IntersectionObserver'in window){
+    const to=new IntersectionObserver(es=>{
+      let th=null;es.forEach(e=>{if(e.isIntersecting)th=e.target.dataset.themeSection});
+      if(th)document.body.dataset.theme=th;
+      else{
+        const v=document.getElementById('veg'),nv=document.getElementById('nonveg'),vh=innerHeight;
+        const vi=v&&v.getBoundingClientRect().top<vh*.65&&v.getBoundingClientRect().bottom>vh*.25;
+        const nvi=nv&&nv.getBoundingClientRect().top<vh*.65&&nv.getBoundingClientRect().bottom>vh*.25;
+        document.body.dataset.theme=vi?'veg':nvi?'nonveg':'neutral';
+      }
+    },{threshold:.22});
+    ts.forEach(s=>to.observe(s));
+  }
+})();
+</script>
+</body>
+</html>
